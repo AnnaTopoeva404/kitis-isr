@@ -7,15 +7,30 @@ h1 { font-size: 24px; letter-spacing: -0.01em; }
 .lessons {
   display: flex;
   flex-direction: column;
-  gap: 10px; /* чтобы карточки не слипались (≥10px) */
-}
+  gap: 10px;  
 
 .lesson-card {
 
     display: flex; align-items: center; gap: 14px;
     border-left: 5px solid var(--subject-color);
     border-radius: 12px; padding: 14px 18px;
-    background: linear-gradient(90deg, ОТТЕНК 0%, ОТТЕНК-СВЕТЛЕЕ 45%, #FFFFFF 100%);
+    
+}
+
+.lesson-card1 {
+
+background: linear-gradient(90deg, #c4b478 0%, #f2eee1 45%,  #f9f8f2 100%);}
+
+.lesson-card2 {
+
+    
+    background: linear-gradient(90deg, #c478c2 0%, #f2eee1 45%,  #f9f8f2 100%);
+       
+}
+
+.lesson-card3 {
+
+    background: linear-gradient(90deg, #78b5c4 0%,  #e1eff2 45%,   #f2f8f9 100%);
        
 }
 
