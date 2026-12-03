@@ -19,18 +19,18 @@ h1 { font-size: 24px; letter-spacing: -0.01em; }
 
 .lesson-card1 {
 
-background: linear-gradient(90deg, #c4b478 0%, #f2eee1 45%,  #f9f8f2 100%);}
+background: linear-gradient(90deg, #c4b478 0%, #f2eee1 45%,  #ffffff 100%);}
 
 .lesson-card2 {
 
     
-    background: linear-gradient(90deg, #c478c2 0%, #f2eee1 45%,  #f9f8f2 100%);
+    background: linear-gradient(90deg, #c478c2 0%, #f2eee1 45%,  #ffffff 100%);
        
 }
 
 .lesson-card3 {
 
-    background: linear-gradient(90deg, #78b5c4 0%,  #e1eff2 45%,   #f2f8f9 100%);
+    background: linear-gradient(90deg, #78b5c4 0%,  #e1eff2 45%,   #ffffff 100%);
        
 }
 
