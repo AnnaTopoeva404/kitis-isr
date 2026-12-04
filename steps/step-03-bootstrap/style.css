@@ -1,0 +1,62 @@
+/* Шаг 02 · карточка пары. Спецификация и цвета — в README.md. */
+
+body { margin: 0; background: #F4F5F7; color: #15171C; font: 16px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px; }
+h1 { font-size: 24px; letter-spacing: -0.01em; }
+
+
+
+.lessons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;  
+
+.lesson-card {
+
+    display: flex; align-items: center; gap: 14px;
+    border-left: 5px solid var(--subject-color);
+    border-radius: 12px; padding: 14px 18px;
+    
+}
+
+.lesson-card1 {
+
+background: linear-gradient(90deg, #c4b478 0%, #f2eee1 45%,  #ffffff 100%);}
+
+.lesson-card2 {
+
+    
+    background: linear-gradient(90deg, #c478c2 0%, #f2eee1 45%,  #ffffff 100%);
+       
+}
+
+.lesson-card3 {
+
+    background: linear-gradient(90deg, #78b5c4 0%,  #e1eff2 45%,   #ffffff 100%);
+       
+}
+
+.lesson-card4 {
+
+    background: linear-gradient(90deg, #6fdd6f 0%,  #e1eff2 45%,   #ffffff 100%);
+       
+}
+
+
+.lesson-num {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  border: 1px solid #E3E6EB;
+  color: var(--subject-color);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lesson-subject { font-weight: 600; }
+.lesson-meta { color: #5B6270; font-size: 13.5px; }
+
+}
