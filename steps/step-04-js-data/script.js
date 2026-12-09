@@ -10,7 +10,7 @@ function renderDay(dayIndex) {
 
     // TODO 2: если дня нет или lessons пуст → «Пар нет» в #app, выход
   if (!day || !day.lessons.length)
-    { document.getElementById('app').innerHTML =  day.weekday + '</h2><p>Пар нет</p>';
+    { document.getElementById('app').innerHTML =  day.weekday + '<h2><p>Пар нет</p></h2>';
 
   return;
 }
