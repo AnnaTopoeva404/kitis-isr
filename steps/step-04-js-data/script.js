@@ -26,7 +26,7 @@ function renderDay(dayIndex) {
   }).join('');
 
 
-// TODO 4: вставь заголовок дня (weekday) + карточки в #app через innerHTML
+// TODO 4: вставь заголовок дня (weekday) + карточки в #app через innerHTML.
   document.getElementById('app').innerHTML = '<h2 class="day-title">' + day.weekday + '</h2>' + cards;
 }
 
