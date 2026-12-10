@@ -3,6 +3,9 @@
  * Контракт: renderDay(dayIndex) — глобальная, рисует в #app. См. README.md.
  * Подсказки с готовыми кусками кода — в README, раздел «Подсказки». */
 
+var FAV_KEY = 'kitis-de:fav';
+var GROUP = 'ИСр24-1';
+
 function renderDay(dayIndex) {
 
    // TODO 1: возьми день из SCHEDULE.days[dayIndex]
